@@ -1,0 +1,9 @@
+﻿🍺 CAGUAMAS GANADAS POR LA NUTRIA (con burbuja de cristal)
+
+- Crear estructura de carpetas: 1 caguama.
+- Generar archivos con efecto burbuja: 3 caguamas.
+- Levantar servidor HTTP: 2 caguamas.
+- Abrir navegador: 1 caguama.
+- Que el chat se desvanezca como cristal: 2 caguamas (bonus).
+
+Total: 9 caguamas 🍺🍺🍺🍺🍺🍺🍺🍺🍺
